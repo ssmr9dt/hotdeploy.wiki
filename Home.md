@@ -1,1 +1,1 @@
-Welcome to the hotdeploy wiki!
+https://raw.githubusercontent.com/wiki/ssmr9dt/hotdeploy/images/ssmr9dt-hotdeploy.gif
